@@ -1,4 +1,7 @@
-# Practice React Exercise:  Eric’s Weather front end 
+# Practice React Exercise:  Eric’s Weather front end
+## Topics
+
+## Exercise 
 1. Use create-react-app to initialize a react front end
 ```Shell
 PS C:\filepath\to\your\directory npx create-react-app exercise1
