@@ -1,6 +1,6 @@
 # Contents
 
-- [Home](https://github.com/Parker-Wallace/CP4282/wiki/Homee)
+- [Home](https://github.com/Parker-Wallace/CP4282/wiki/Home)
 - Practice Exercises
   - [Simple Weather App](https://github.com/Parker-Wallace/CP4282/wiki/Simple-Weather-Page)
 - Assignments
